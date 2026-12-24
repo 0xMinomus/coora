@@ -5,7 +5,7 @@
 <h3 align="center">Coora — an all-in-one collaborative workspace that brings tasks, schedules, Google Workspace files, real-time chat, and voice rooms into a single tab.</h3>
 
 <p align="center">
-  <a href="#semifinalist-certificates"><img src="https://img.shields.io/badge/STACK_GDGoC_ITB_2026-Semifinalist-F59E0B?style=for-the-badge&logo=google&logoColor=white" alt="STACK GDGoC ITB 2026 Semifinalist" /></a>
+  <a href="#semifinalist-certificates"><img src="https://img.shields.io/badge/STACK_GDGoC_ITB_2026-Semifinalist-F59E0B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik03LjIxIDE1IDIuNjYgNy4xNGEyIDIgMCAwIDEgLjEzLTIuMkw0LjQgMi44QTIgMiAwIDAgMSA2IDJoMTJhMiAyIDAgMCAxIDEuNi44bDEuNiAyLjE0YTIgMiAwIDAgMSAuMTQgMi4yTDE2Ljc5IDE1Ii8%2BPHBhdGggZD0iTTExIDEyIDUuMTIgMi4yIi8%2BPHBhdGggZD0ibTEzIDEyIDUuODgtOS44Ii8%2BPHBhdGggZD0iTTggN2g4Ii8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxNyIgcj0iNSIvPjxwYXRoIGQ9Ik0xMiAxOHYtMmgtLjUiLz48L3N2Zz4%3D" alt="STACK GDGoC ITB 2026 Semifinalist" /></a>
 </p>
 
 <p align="center">
@@ -52,6 +52,7 @@
 - [Code of Conduct](#code-of-conduct)
 - [Security](#security)
 - [License](#license)
+- [Semifinalist Certificates](#semifinalist-certificates)
 
 ## About
 
@@ -77,18 +78,6 @@ We built Coora for **STACK 2026** (Case 1: Smarter Campus and Learning), organiz
 | A.A. Anggra Krishna Dananjaya | `@NeffexRa` | UI/UX and Frontend | [PDF](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.pdf) |
 | Art Darrell Ridel Rumagit | `@adrr-dev` | Backend and Database | [PDF](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.pdf) |
 | Kadek Sabda Abilian | - | QA and UX | [PDF](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.pdf) |
-
-### Semifinalist Certificates
-
-Awarded to **Team 0xAlpha** for advancing to the semifinals of the **STACK GDGoC ITB Hackathon 2026** (Bandung, 23 December 2026). Click any certificate to view the original PDF:
-
-| I Komang Andika Putra | A.A. Anggra Krishna Dananjaya |
-|---|---|
-| [![Certificate — I Komang Andika Putra](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.webp)](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.pdf) | [![Certificate — A.A. Anggra Krishna Dananjaya](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.webp)](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.pdf) |
-
-| Art Darrell Ridel Rumagit | Kadek Sabda Abilian |
-|---|---|
-| [![Certificate — Art Darrell Ridel Rumagit](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.webp)](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.pdf) | [![Certificate — Kadek Sabda Abilian](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.webp)](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.pdf) |
 
 ### Scope boundary: Semifinal vs Final Day
 
@@ -292,3 +281,15 @@ See [SECURITY.md](SECURITY.md) for client security boundaries and private vulner
 ## License
 
 Licensed under the Apache License, Version 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). Built with appreciation for GDGoC ITB STACK 2026.
+
+## Semifinalist Certificates
+
+Awarded to **Team 0xAlpha** for advancing to the semifinals of the **STACK GDGoC ITB Hackathon 2026** (Bandung, 23 December 2026). Click any certificate to view the original PDF:
+
+| I Komang Andika Putra | A.A. Anggra Krishna Dananjaya |
+|---|---|
+| [![Certificate — I Komang Andika Putra](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.webp)](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.pdf) | [![Certificate — A.A. Anggra Krishna Dananjaya](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.webp)](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.pdf) |
+
+| Art Darrell Ridel Rumagit | Kadek Sabda Abilian |
+|---|---|
+| [![Certificate — Art Darrell Ridel Rumagit](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.webp)](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.pdf) | [![Certificate — Kadek Sabda Abilian](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.webp)](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.pdf) |
