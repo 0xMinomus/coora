@@ -2,7 +2,11 @@
   <img src="web/og-image.png" alt="Coora Student Space" width="760" />
 </p>
 
-<h3 align="center">Coora Student Space: the workspace for student group projects, bringing tasks, schedules, Drive files, chat, and voice into one tab.</h3>
+<h3 align="center">Coora — an all-in-one collaborative workspace that brings tasks, schedules, Google Workspace files, real-time chat, and voice rooms into a single tab.</h3>
+
+<p align="center">
+  <a href="#semifinalist-certificates"><img src="https://img.shields.io/badge/STACK_GDGoC_ITB_2026-Semifinalist-F59E0B?style=for-the-badge&logo=google&logoColor=white" alt="STACK GDGoC ITB 2026 Semifinalist" /></a>
+</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-green.svg" alt="License: Apache-2.0" /></a>
@@ -10,7 +14,6 @@
   <img src="https://img.shields.io/badge/dart-%5E3.14-0175C2.svg" alt="Dart ^3.14" />
   <a href="https://drive.google.com/file/d/1GSLH2XDq0W08hIcj3gD82PB-VDPrDKUG/view"><img src="https://img.shields.io/badge/registered_users-350%2B_live-0EA5E9.svg" alt="350+ Registered Users" /></a>
   <img src="https://img.shields.io/badge/tests-101_VM_%2B_34_Chrome-brightgreen.svg" alt="Tests: 101 VM + 34 Chrome" />
-  <a href="#stack-2026-and-team-0xalpha"><img src="https://img.shields.io/badge/GDGoC_ITB-STACK_2026_Semifinalist-2563EB.svg" alt="GDGoC ITB STACK 2026 Semifinalist" /></a>
 </p>
 
 <p align="center">
@@ -68,12 +71,24 @@ For team contributors: read [AGENTS.md](AGENTS.md) before making code changes, a
 
 We built Coora for **STACK 2026** (Case 1: Smarter Campus and Learning), organized by **Google Developer Groups on Campus, Institut Teknologi Bandung (GDGoC ITB)**. We thank the GDGoC ITB committee and mentors for running the competition and shaping clear engineering milestones from the Preliminary round through Semifinal and Final Day.
 
-| Member | GitHub | Role |
-|---|---|---|
-| I Komang Andika Putra | `@0xMinomus` | Leader / Product Manager |
-| A.A. Anggra Krishna Dananjaya | `@NeffexRa` | UI/UX and Frontend |
-| Art Darrell Ridel Rumagit | `@adrr-dev` | Backend and Database |
-| Kadek Sabda Abilian | - | QA and UX |
+| Member | GitHub | Role | Certificate |
+|---|---|---|---|
+| I Komang Andika Putra | `@0xMinomus` | Leader / Product Manager | [PDF](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.pdf) |
+| A.A. Anggra Krishna Dananjaya | `@NeffexRa` | UI/UX and Frontend | [PDF](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.pdf) |
+| Art Darrell Ridel Rumagit | `@adrr-dev` | Backend and Database | [PDF](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.pdf) |
+| Kadek Sabda Abilian | - | QA and UX | [PDF](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.pdf) |
+
+### Semifinalist Certificates
+
+Awarded to **Team 0xAlpha** for advancing to the semifinals of the **STACK GDGoC ITB Hackathon 2026** (Bandung, 23 December 2026). Click any certificate to view the original PDF:
+
+| I Komang Andika Putra | A.A. Anggra Krishna Dananjaya |
+|---|---|
+| [![Certificate — I Komang Andika Putra](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.webp)](docs/certificates/I_Komang_Andika_Putra_STACK_2026_Semifinalist.pdf) | [![Certificate — A.A. Anggra Krishna Dananjaya](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.webp)](docs/certificates/AA_Anggra_Krishna_Dananjaya_STACK_2026_Semifinalist.pdf) |
+
+| Art Darrell Ridel Rumagit | Kadek Sabda Abilian |
+|---|---|
+| [![Certificate — Art Darrell Ridel Rumagit](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.webp)](docs/certificates/Art_Darrell_Ridel_Rumagit_STACK_2026_Semifinalist.pdf) | [![Certificate — Kadek Sabda Abilian](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.webp)](docs/certificates/Kadek_Sabda_Abilian_STACK_2026_Semifinalist.pdf) |
 
 ### Scope boundary: Semifinal vs Final Day
 
@@ -232,6 +247,7 @@ coora-frontend/
 │   ├── fonts/               # Instrument Sans weights + OFL.txt
 │   └── landing/             # 12 WebP screenshots (EN/ID, light/dark)
 ├── docs/
+│   ├── certificates/        # STACK GDGoC ITB 2026 Semifinalist certificates (PDF + WebP previews)
 │   └── screenshots/         # Core feature PNG captures from live QA
 ├── lib/
 │   ├── app/                 # go_router routes, AppScope, theme tokens
